@@ -4,6 +4,6 @@
 2) Download this project **Download ZIP**
 3) **Extract** node_modules ZIP archive 
 
-4) Alse you can connect via IP adress [http://46.28.111.17:3000](46.28.111.17:3000). 
+4) Alse you can connect via IP address http://46.28.111.17:3000 
 5) You can play online 👍
  
